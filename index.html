@@ -3,12 +3,220 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JSAssign4</title>
+    <title>Customer Details Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    
+    <div class="container" id="main">
+      <h1 class="customerDetailsHeader">Customer Details:</h1>
 
+      <form action="" class="form" id="customerForm">
+        <!-- FName -->
+        <div class="form-group" id="nameGroup">
+          <label class="form-label"
+            >Full Name <span class="required"> * </span></label
+          >
+          <div class="name-row">
+            <div class="field-wrapper">
+              <input type="text" id="firstName" class="form-input" />
+              <label class="field-label">First Name</label>
+            </div>
+
+            <div class="field-wrapper">
+              <input type="text" id="lastName" class="form-input" />
+              <label class="field-label">Last Name</label>
+            </div>
+          </div>
+          <div class="error" id="nameError">
+            <p class="errorText">This field is required.</p>
+          </div>
+        </div>
+
+        <!-- Address -->
+        <div class="form-group" id="addressGroup">
+          <label class="form-label"
+            >Address <span class="required">*</span></label
+          >
+          <div class="field-wrapper">
+            <input type="text" id="street1" class="form-input" />
+            <label class="field-label">Street Address</label>
+          </div>
+          <div class="field-wrapper">
+            <input type="text" id="street2" class="form-input" />
+            <label class="field-label">Street Address Line 2</label>
+          </div>
+          <div class="address-row">
+            <div class="field-wrapper">
+              <input type="text" id="city" class="form-input" />
+              <label class="field-label">City</label>
+            </div>
+            <div class="field-wrapper">
+              <input type="text" id="state" class="form-input" />
+              <label class="field-label">State / Province</label>
+            </div>
+          </div>
+          <div class="field-wrapper">
+            <input type="text" id="postal" class="form-input" />
+            <label class="field-label">Postal / Zip Code</label>
+          </div>
+          <div class="error" id="addressError">
+            <p class="errorText">This field is required.</p>
+          </div>
+        </div>
+
+        <!--phone-->
+        <div class="form-group" id="phoneGroup">
+          <label class="form-label"
+            >Phone Number <span class="required">*</span></label
+          >
+          <input
+            type="text"
+            id="phone"
+            class="form-input phone-input"
+            placeholder="(000) 000-0000"
+          />
+          <div class="error" id="phoneError">
+            <p class="errorText">This field is required.</p>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group" id="emailGroup">
+          <label class="form-label">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            class="form-input email-input"
+            placeholder="ex: email@yahoo.com"
+          />
+          <label class="field-label">example@example.com</label>
+          <div class="error" id="emailError">
+            <p class="errorText">Enter a valid e-mail address.</p>
+          </div>
+        </div>
+        <div>
+          <hr />
+        </div>
+
+        <!--How did u hear about us-->
+        <div class="form-group" id="howdidGroup">
+          <label class="form-label"
+            >How did you hear about us? <span class="required">*</span></label
+          >
+          <select id="howHeard" class="form-select">
+            <option value="">Please Select</option>
+            <option value="Newspaper">Newspaper</option>
+            <option value="Internet">Internet</option>
+            <option value="Magazine">Magazine</option>
+            <option value="Other" id="otherOption">
+              Other (Please Specify...)
+            </option>
+          </select>
+          <div class="otherOption" id="choosenOther">
+            <label class="form-label"
+              >Other <span class="required">*</span></label
+            >
+            <input type="text" id="other" class="form-input howHeard-input" />
+          </div>
+          <div class="error" id="howdidError">
+            <p class="errorText">This Field is required.</p>
+          </div>
+        </div>
+
+        <!--feedback-->
+        <div class="form-group" id="feedbackGroup">
+          <label class="form-label">Feedback about us:</label>
+          <textarea id="feedback" class="form-textarea" rows="6"></textarea>
+        </div>
+
+        <!--suggestions -->
+        <div class="form-group" id="suggestionsGroup">
+          <label class="form-label"
+            >Suggestions if any for further improvement:</label
+          >
+          <textarea id="suggestions" class="form-textarea" rows="6"></textarea>
+        </div>
+
+        <!-- recommends -->
+        <div class="form-group" id="recommendsGroup">
+          <label class="form-label">Will you be willing to recommend us?</label>
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="recommend"
+                value="yes"
+                id="checkbox"
+              />
+              Yes
+            </label>
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="recommend"
+                value="maybe"
+                id="checkbox"
+              />
+              Maybe
+            </label>
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="recommend"
+                value="no"
+                id="checkbox"
+              />
+              No
+            </label>
+          </div>
+        </div>
+
+        <!--table-->
+        <div class="form-group">
+          <label class="form-label"
+            >Please give reference of any two people whom you feel:</label
+          >
+          <table class="table" id="referenceTable">
+            <thead>
+              <tr>
+                <th class="th1"></th>
+                <th>Full Name</th>
+                <th>Address</th>
+                <th>Contact Number</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="row-number">1</td>
+                <td><input type="text" class="ref-fullname" /></td>
+                <td><input type="text" class="ref-address" /></td>
+                <td><input type="text" class="ref-contact" /></td>
+              </tr>
+              <tr>
+                <td class="row-number">2</td>
+                <td><input type="text" class="ref-fullname" /></td>
+                <td><input type="text" class="ref-address" /></td>
+                <td><input type="text" class="ref-contact" /></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div><hr /></div>
+        <button type="submit" class="submit-btn" id="submitBtn">Submit</button>
+      </form>
+    </div>
+
+    <div class="successPart" id="success">
+      <img src="./accept.png" alt="successImg" width="100" height="100" />
+      <h3>Thank You</h3>
+      <p>Your Submission has been received.</p>
+    </div>
 
     <script src="./main.js"></script>
   </body>
