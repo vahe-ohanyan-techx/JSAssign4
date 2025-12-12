@@ -1,0 +1,240 @@
+:root {
+  --main-text: rgb(44, 51, 69);
+  --secondary-text: rgb(87, 100, 126);
+  --dark-red: rgb(242, 58, 60);
+  --light-red: rgb(255, 237, 237);
+  --dark-blue: rgb(46, 105, 255);
+  --light-blue: rgb(241, 245, 255);
+  --table-color: rgb(195, 202, 216);
+  --green-color: rgb(24, 189, 91);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--light-blue);
+  margin: 20px 20px;
+}
+
+.container {
+  background-color: white;
+  width: 900px;
+  /* max-width: /; */
+  margin: 10px 350px;
+  padding: 10px 50px;
+}
+
+.customerDetailsHeader {
+  font-size: 34px;
+  font-weight: 600;
+  color: var(--main-text);
+  padding-bottom: 20px;
+  border-bottom: 1px solid #9ca3af;
+}
+.required {
+  color: var(--dark-red);
+}
+
+.form {
+  display: flex;
+  gap: 35px;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+}
+
+.form-label {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--main-text);
+  margin-bottom: 5px;
+}
+
+.field-wrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field-label {
+  font-size: 16px;
+  color: var(--secondary-text);
+  font-weight: 400;
+}
+
+.form-input {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  color: var(--main-text);
+}
+
+.form-input::placeholder {
+  color: #9ca3af;
+}
+
+.name-row {
+  gap: 15px;
+  display: flex;
+}
+.address-row {
+  display: flex;
+  gap: 15px;
+}
+
+.phone-input {
+  max-width: 300px;
+}
+.email-input {
+  max-width: 300px;
+}
+
+.form-select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  color: var(--secondary-text);
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+  max-width: 300px;
+}
+
+.form-textarea {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  color: var(--main-text);
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.checkbox-group {
+  display: grid;
+  gap: 30px;
+  align-items: center;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  color: var(--main-text);
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table thead {
+  background-color: var(--table-color);
+  color: var(--main-text);
+  border-radius: 20px;
+}
+
+.table th {
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--main-text);
+  border: 1px solid #b8c0d0;
+}
+
+.table thead th:first-child {
+  border: none;
+  background-color: #fff;
+  color: none;
+}
+
+.table td {
+  /* padding: 8px 12px; */
+  border: 1px solid #d1d5db;
+}
+.table input {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+}
+.row-number {
+  text-align: center;
+  color: var(--main-text);
+  background-color: var(--table-color);
+}
+
+.submit-btn {
+  width: 140px;
+  color: whitesmoke;
+  background-color: var(--green-color);
+  border: none;
+  border-radius: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  cursor: pointer;
+}
+
+.error {
+  display: none;
+  background-color: var(--dark-red);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+
+.errorText {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.successPart {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0px;
+  padding: 50px auto 50px;
+  max-width: 500px;
+  margin: 100px auto;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.successPart img {
+  display: block;
+  padding: 20px 200px;
+}
+.successPart h3 {
+  font-size: 24px;
+}
+.successPart p {
+  font-size: 18px;
+  padding-bottom: 20px;
+}
+
+.otherOption {
+  display: none;
+  gap: 10px;
+}
